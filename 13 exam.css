@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+}
+
+header {
+  text-align: center;
+  background-color: #004080;
+  color: white;
+  padding: 10px;
+}
+
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 800px;
+}
+
+#chat-box {
+  border: 1px solid #ccc;
+  height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+  background: #f9f9f9;
+  margin-bottom: 10px;
+}
